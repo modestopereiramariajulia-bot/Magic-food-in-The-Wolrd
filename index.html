@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador de Sabores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 onclick="showHome()" style="cursor:pointer">Magic food in The Wolrd</h1>
+    </header>
+
+    <section id="home-page" class="view">
+        <h2>Escolha um País</h2>
+        <div class="grid-container" id="countries-grid"></div>
+    </section>
+
+    <section id="recipes-page" class="view hidden">
+        <button class="back-btn" onclick="showHome()">← Voltar</button>
+        <h2 id="country-title">Receitas</h2>
+        <div class="grid-container" id="recipes-grid"></div>
+    </section>
+
+    <section id="details-page" class="view hidden">
+        <button class="back-btn" id="back-to-recipes">← Voltar para Receitas</button>
+        <div class="recipe-detail-card">
+            <h2 id="recipe-name">Nome da Receita</h2>
+            <div class="content-split">
+                <div class="ingredients">
+                    <h3>Ingredientes Necessários</h3>
+                    <ul id="ingredients-list"></ul>
+                </div>
+                <div class="instructions">
+                    <h3>Modo de Preparo Detalhado</h3>
+                    <ol id="instructions-list"></ol>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
